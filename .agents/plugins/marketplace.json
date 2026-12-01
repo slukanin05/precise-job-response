@@ -1,0 +1,20 @@
+{
+  "name": "precise-job-response",
+  "interface": {
+    "displayName": "Точный отклик"
+  },
+  "plugins": [
+    {
+      "name": "precise-job-response",
+      "source": {
+        "source": "local",
+        "path": "./plugins/precise-job-response"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

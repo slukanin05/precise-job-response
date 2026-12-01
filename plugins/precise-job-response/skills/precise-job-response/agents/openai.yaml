@@ -1,0 +1,4 @@
+interface:
+  display_name: "Точный отклик"
+  short_description: "Оценка вакансии, выбор резюме и точный отклик"
+  default_prompt: "Используй $precise-job-response: оцени вакансию по моим материалам, выбери резюме и подготовь отклик."

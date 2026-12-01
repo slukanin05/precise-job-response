@@ -1,0 +1,11 @@
+# Личные материалы пользователей не входят в проект
+/private/
+/candidate-data/
+/resumes/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
